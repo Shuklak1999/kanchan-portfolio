@@ -1,0 +1,7 @@
+# Netlify redirects file
+
+# Redirect root to index.html
+/*    /index.html   200
+
+# Form submission redirects are handled by the form action attribute
+# Thank you page is already configured in the form action

@@ -1,0 +1,32 @@
+[build]
+  # Directory to publish (default is root)
+  publish = "."
+
+[build.environment]
+  # Node.js version (if needed for build process)
+  NODE_VERSION = "18"
+
+[[redirects]]
+  # Handle SPA routing
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production]
+  # Production build settings
+  command = "echo 'Static site - no build needed'"
+
+# Form settings
+[build.processing]
+  skip_processing = false
+
+[build.processing.html]
+  pretty_urls = true
+
+[build.processing.css]
+  bundle = true
+  minify = true
+
+[build.processing.js]
+  bundle = false
+  minify = true
